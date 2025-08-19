@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Javascript Dan Html</title>
+    <link rel="shortcut icon" href="img/Html.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <p>
+        1 + 1 = <span id="hasil">0</span>
+    </p>
+
+    <button type="button" onclick="hitung()">Klik Saya</button>
+
+    <script>
+
+        function hitung() {
+            const a=1
+            const b=1
+            const hasil = a + b;
+
+            document.getElementById('hasil').innerHTML = hasil;
+        }
+
+    </script>
+</body>
+
+</html>

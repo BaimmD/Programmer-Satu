@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perhitungan HTML Dan JavaScript</title>
+    <link rel="shortcut icon" href="img/Html.png" type="image/x-icon">
+</head>
+
+<body>
+    <h2>Penjumlahan Dua Angka</h2>
+
+    <label for="angka">Angka 1</label>
+    <input type="number" id="angka1">
+
+    <label for="angka">Angka 2</label>
+    <input type="number" id="angka2"> 
+
+    <button onclick="hitungJumlah()">Hitung Jumlah</button>
+
+    <h3>Hasil: <span id="hasil">0</span></h3>
+
+    <script>
+        function hitungJumlah() {
+            const angka1 = parseFloat(document.getElementById('angka1').value) || 0;
+            const angka2 = parseFloat(document.getElementById('angka2').value) || 0;
+            const jumlah = angka1 + angka2
+            console.log(jumlah);
+
+            document.getElementById('hasil').textContent = jumlah;
+        }
+    </script>
+</body>
+</html>
